@@ -10,6 +10,8 @@ Geet Khatri-78
 ## Country:Nepal
 ## **Figma link:**
 https://www.figma.com/proto/gEx7XWlabxlDwjuteyOCpc/LA_A12_B3_GR1_Travel_Diary?node-id=3-14&t=gfS0GS1ss3hkIusD-1&scaling=contain&content-scaling=fixed&page-id=0%3A1
+## Website link:
+https://fancy-pie-a4cc23.netlify.app
 ## **Fonts used:**
 1. Yellowtail (script):	The logo and the big script headings like "Our Travel Diary ♡"
 2. Caveat (bold 700,handwriting):	Polaroid captions and handwritten-style notes
